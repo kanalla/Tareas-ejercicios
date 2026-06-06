@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Wallet - Menú Principal</title>
+
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+        <script src="../js/menu.js" defer></script>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <style>
+            body {
+            padding: 20px;
+            }
+
+            .container {
+            container: fluid;
+            max-width: 400px;
+            margin: 0 auto;
+            width:400px;
+            padding:30px;
+            background:white;
+            border-radius:15px;
+            box-shadow:0 0 15px rgba(0,0,0,0.2);
+            margin:auto;
+            margin-top:100px;
+            }
+
+            .btn {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+
+            #mensaje {
+                margin-top: 20px;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+
+        <div class="container">
+            <h2>Menú Principal</h2>
+            <p>Saldo actual: $<span id="saldo">0</span></p>
+            <button id="depositarBtn" class="btn btn-primary">
+                Depositar
+            </button>
+            <button id="enviarBtn" class="btn btn-success">
+                Enviar Dinero
+            </button>
+            <button id="movimientosBtn" class="btn btn-info">
+                Últimos Movimientos
+            </button>
+            <div id="redirectionMsg" class="alert alert-success mt-2" style="display:none;">
+                Redirigiendo
+            </div>
+        </div>
+
+    </body>
+</html>

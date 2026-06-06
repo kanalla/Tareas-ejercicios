@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Últimos Movimientos</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="../js/transactions.js" defer></script>
+
+    <style>
+        body {
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 400px;
+            width: 400px;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            margin: auto;
+            margin-top: 100px;
+        }
+
+        .movimiento {
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Últimos Movimientos</h2>
+
+    <div class="form-group">
+        <label for="filtroTipo">Filtrar por tipo:</label>
+        <select id="filtroTipo" class="form-control">
+            <option value="todos">Todos</option>
+            <option value="compra">Compra</option>
+            <option value="deposito">Depósito</option>
+            <option value="transferencia_recibida">
+                Transferencia recibida
+            </option>
+        </select>
+    </div>
+
+    <div id="listaMovimientos"></div>
+
+    <a href="../HTML/menu.html" class="btn btn-primary mt-3">
+        Volver al Menú
+    </a>
+
+</div>
+
+</body>
+</html>
